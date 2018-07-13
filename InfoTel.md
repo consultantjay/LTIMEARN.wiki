@@ -11,7 +11,7 @@ InfoTel will provide the exact details required by the customer. It includes inf
 
 1.Applying various filters while searching (Hotel Name, City , Hotel Star Rating etc)
 
-2.Plotting Clinic location on Google Map (using Angular Google Maps Component)
+2.Plotting hotel location on Google Map (using Angular Google Maps Component)
 
 3.Providing Various informative fields
 
