@@ -51,7 +51,7 @@ MongoDB is a document database with the scalability and flexibility that you wan
 **Why NoSQL?**
 NoSQL systems are distributed, non-relational databases designed for large-scale data storage and for massively-parallel, high-performance data processing across a large number of commodity servers. They arose out of a need for agility, performance, and scale, and can support a wide set of use cases, including exploratory and predictive analytics in real-time. They arose out of a need for agility, performance, and scale, and can support a wide set of use cases, including exploratory and predictive analytics in real-time. Built by top internet companies to keep pace with the data deluge, NoSQL data base scales horizontally, and is designed to scale to hundreds of millions and even billions of users doing updates as well as reads.
 
-### Following MongoDB Coding-style is used:
+**Following MongoDB Coding-style is used:** 
 
 1. Consistency:
    The most important guideline is to be consistent with the existing style in the files.
@@ -70,7 +70,7 @@ NoSQL systems are distributed, non-relational databases designed for large-scale
 
 Node.js is an open-source, cross-platform JavaScript run-time environment that executes JavaScript code server-side. Historically, JavaScript was used primarily for client-side scripting, in which scripts written in JavaScript are embedded in a webpage's HTML and run client-side by a JavaScript engine in the user's web browser.
 
-### Following Nodejs  and npm Coding-style is used:
+**Following Nodejs  and npm Coding-style is used:**
 
 npm's coding style is a bit unconventional. It is not different for difference's sake, but rather a carefully crafted style that is designed to reduce visual clutter and make bugs more apparent.
 
@@ -122,7 +122,7 @@ npm's coding style is a bit unconventional. It is not different for difference's
 
 Express.js, or simply Express, is a web application framework for Node.js, released as free and open-source software under the MIT License. It is designed for building web applications and APIs.It has been called the de facto standard server framework for Node.js.
 
-### Following Express.js Coding-style is used:
+**Following Express.js Coding-style is used:**
 
 1. 2 spaces – for indentation
 2. Single quotes for strings 
@@ -134,7 +134,7 @@ Express.js, or simply Express, is a web application framework for Node.js, relea
 
 Angular (commonly referred to as "Angular 2+" or "Angular v2 and above") is a TypeScript-based open-source front-end web application platform led by the Angular Team at Google and by a community of individuals and corporations. Angular is a complete rewrite from the same team that built AngularJS.
 
-### Following  Coding-style is used:
+**Following  Coding-style is used:**
 
 1. File structure conventions:
    * The name of the components should make resemblance with the functionality for which it has been built.
@@ -156,7 +156,7 @@ Angular (commonly referred to as "Angular 2+" or "Angular v2 and above") is a Ty
 
 In computing, React (also known as React.js or ReactJS) is a JavaScript library for building user interfaces. It is maintained by Facebook and a community of individual developers and companies.React can be used as a base in the development of single-page or mobile applications. Complex React applications usually require the use of additional libraries for state management, routing, and interaction with an API.
 
-### Following  Coding-style is used:
+**Following  Coding-style is used:**
 
 1. Destructuring props:
    It makes assigning object properties to variables feel like much less of a chore.
