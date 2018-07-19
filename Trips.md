@@ -6,7 +6,7 @@ Trips is an applicaton used for searching and sorting of resorts according to th
 
 ### Features that will be delivered:
 1.Various search criteria
-	
+
      search through City
 	
      search through Area
