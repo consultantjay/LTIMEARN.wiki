@@ -6,9 +6,12 @@ Trips is an applicaton used for searching and sorting of resorts according to th
 
 ### Features that will be delivered:
 1.Various search criteria
-	search through City
-	search through Area
-	search through Hotel name
+	
+     search through City
+	
+     search through Area
+	
+     search through Hotel name
 		
 2.Sorting	
 
@@ -67,26 +70,43 @@ Fields : 20
 Node.js Query example. Documents are returned on the basis of city name provided. Hospital Name and description is returned by the following query.
 
 //*1.Search by city 
+
 var mongojs = require('mongojs');
+
 var db = mongojs('project',['hotel','hotels_feedback']);
+
 	db.hotel.find({"city":new RegExp('^'+req.params.city,'i')},function(err,docs){
+
     	res.json(docs);
+
   	});
 
 The Service APIs are called whenever an event is hit on the User Interface. Express APIs are written in node.js with callback functions to avoid any blocking, and allows other code to be run in the meantime.
 
 var express = require('express');
+
 var app=express();
+
 var bodyParser = require('body-parser');
+
 app.use(bodyParser.json());
+
 var mongojs = require('mongojs');
+
 var db = mongojs('project',['hotel','hotels_feedback']);
+
 app.use(express.static(__dirname)); //to tell server that this is root folder
+
 //Service call for list users
+
 app.get('/list/city/:city',function(req,res){
+
 	db.hotel.find({"city":new RegExp('^'+req.params.city,'i')},function(err,docs){
+
     	res.json(docs);
+
   	});
+
 });
 app.listen(3000);
 console.log("Running on port 3000");
