@@ -1,10 +1,10 @@
-What is Trips
+# What is Trips
 Trips,is a web application developed to explore various resorts.User will be able to search resorts. Trips be will helpful to those who are planning for a vacation and searching for resorts so trips will help them to save their time by providing the exact and specific information.
 
-Product Description:
+## Product Description:
 Trips is an applicaton used for searching and sorting of resorts according to the requirememt. It will also get the list of all the resorts according to the search done by the user. Trips will give the facility to user to view the Resorts on the map.
 
-Features that will be delivered:
+### Features that will be delivered:
 1.Various search criteria
 	search through City
 	search through Area
@@ -14,40 +14,40 @@ Features that will be delivered:
 4.Detailed view of each resort
 5.Google map (for plotting the location of specific resort)
 
-Future Scope(features will be implementing in future)
+### Future Scope(features will be implementing in future)
 1.Booking Resorts
 2.Reviews 
 3.Offers
 4.Ways to reach to the specific place from users current location
 4.Covering more regions by expanding dataset
 
-Technologies used
+### Technologies used
 1.Mongo DB
 2.Node JS
 3.Express JS
 4.Angular 6
 5.React JS
 
-Why NoSQL?
+## Why NoSQL?
 NoSQL systems are distributed, non-relational databases designed for large-scale data storage and for massively-parallel, high-performance data processing across a large number of commodity servers. They arose out of a need for agility, performance, and scale, and can support a wide set of use cases, including exploratory and predictive analytics in real-time. They arose out of a need for agility, performance, and scale, and can support a wide set of use cases, including exploratory and predictive analytics in real-time. Built by top internet companies to keep pace with the data deluge, NoSQL data base scales horizontally, and is designed to scale to hundreds of millions and even billions of users doing updates as well as reads.
 
-MongoDB
+### MongoDB
 MongoDB is a document database with the scalability and flexibility that you want with the querying and indexing that you need. MongoDB is a free and open-source cross-platform document-oriented database program. Classified as a NoSQL database program, MongoDB uses JSON-like documents with schemas. MongoDB is developed by MongoDB Inc., and is published under a combination of the GNU Affero General Public License and the Apache License.
 
-Node.js
+### Node.js
 Node.js is an open-source, cross-platform JavaScript run-time environment that executes JavaScript code server-side. Historically, JavaScript was used primarily for client-side scripting, in which scripts written in JavaScript are embedded in a webpage's HTML and run client-side by a JavaScript engine in the user's web browser.
 
-Express.js
+### Express.js
 Express.js, or simply Express, is a web application framework for Node.js, released as free and open-source software under the MIT License. It is designed for building web applications and APIs.It has been called the de facto standard server framework for Node.js.
 
-Angular
+### Angular
 Angular (commonly referred to as "Angular 2+" or "Angular v2 and above") is a TypeScript-based open-source front-end web application platform led by the Angular Team at Google and by a community of individuals and corporations. Angular is a complete rewrite from the same team that built AngularJS.
 
-React
+### React
 In computing, React (also known as React.js or ReactJS) is a JavaScript library for building user interfaces. It is maintained by Facebook and a community of individual developers and companies.React can be used as a base in the development of single-page or mobile applications. Complex React applications usually require the use of additional libraries for state management, routing, and interaction with an API.
 
 
-Functionality
+## Functionality
 MongoDB queries are used to access list of required details from the Database.
 Documents: 4007
 Fields : 20
