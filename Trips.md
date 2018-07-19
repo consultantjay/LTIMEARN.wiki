@@ -8,24 +8,36 @@ Trips is an applicaton used for searching and sorting of resorts according to th
 1.Various search criteria
 	search through City
 	search through Area
-	search through Hotel name		
+	search through Hotel name
+		
 2.Sorting	
+
 3.Listing resorts 
+
 4.Detailed view of each resort
+
 5.Google map (for plotting the location of specific resort)
 
 ### Future Scope(features will be implementing in future)
 1.Booking Resorts
+
 2.Reviews 
+
 3.Offers
+
 4.Ways to reach to the specific place from users current location
+
 4.Covering more regions by expanding dataset
 
 ### Technologies used
 1.Mongo DB
+
 2.Node JS
+
 3.Express JS
+
 4.Angular 6
+
 5.React JS
 
 ## Why NoSQL?
