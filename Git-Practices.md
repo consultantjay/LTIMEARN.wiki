@@ -54,22 +54,24 @@ Table of Contents
 53. Frequently asked questions
 
 
-1. Introduction into version control systems
-1.1. What is a version control system?
+***
+
+# 1. Introduction into version control systems
+-- 1.1. What is a version control system?
 A version control system (VCS) allows you to track the history of a collection of files. It supports creating different versions of this collection. Each version captures a snapshot of the files at a certain point in time and the VCS allows you to switch between these versions. These versions are stored in a specific place, typically called a repository.
 
 You may, for example, revert the collection of files to a state from 2 days ago. Or you may switch between versions of your files for experimental features. The process of creating different versions (snapshots) in the repository is depicted in the following graphic. Please note that this picture fits primarily to Git. Other version control systems like Concurrent Versions System (CVS) don’t create snapshots of the files but store file deltas.
  
 VCS are typically used to track changes in text files. These text files can for example be source code for a programming language, HTML or configuration files. Of course, version control systems are not limited to text files, they can also handle other types of files. For example, you may use a VCS to track the different versions of a png file.
 
-1.2. Localized and centralized version control systems
+-- 1.2. Localized and centralized version control systems
 A localized version control system keeps local copies of the files. This approach can be as simple as creating a manual copy of the relevant files.
 
 A centralized version control system provides a server software component which stores and manages the different versions of the files. A developer can copy (checkout) a certain version from the central sever onto their individual computer.
 
 Both approaches have the drawback that they have one single point of failure. In a localized version control systems it is the individual computer and in a centralized version control systems it is the server machine. Both system makes it also harder to work in parallel on different features.
 
-1.3. Distributed version control systems
+-- 1.3. Distributed version control systems
 In a distributed version control system each user has a complete local copy of a repository on his individual computer. The user can copy an existing repository. This copying process is typically called cloning and the resulting repository can be referred to as a clone.
 
 Every clone contains the full history of the collection of files and a cloned repository has the same functionality as the original repository.
