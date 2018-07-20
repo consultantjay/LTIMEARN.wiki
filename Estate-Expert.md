@@ -27,6 +27,8 @@ Contact for any query
 
 
 
+
+
 **Future Scope**
 
 Comparing multiple properties
@@ -36,6 +38,9 @@ Providing contact details of the owner/agent of a particular property
 Booking of residential properties
 
 Expansion of data set to further include more services and across several countries.
+
+
+
 
 
 **About**
@@ -51,6 +56,7 @@ Express.js
 Angular
 
 React
+
 
 
 ### **MongoDB**
