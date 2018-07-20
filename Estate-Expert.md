@@ -31,9 +31,13 @@ Expansion of data set to further include more services and across several countr
 Estate Expert is built on MEAN Stack technology which includes:
 
 MongoDB
+
 Node.js
+
 Express.js
+
 Angular
+
 React
 
 
@@ -125,7 +129,7 @@ Unit test file names: Naming test specification files the same as the component 
 Coding conventions Classes: Upper camel case when naming classes. Constants: Declaring variables with const if their values should not change during the application lifetime. Properties and methods: Lower camel case to name properties and methods.
 
 
-**### React**
+### **React**
 In computing, React (also known as React.js or ReactJS) is a JavaScript library for building user interfaces. It is maintained by Facebook and a community of individual developers and companies.React can be used as a base in the development of single-page or mobile applications. Complex React applications usually require the use of additional libraries for state management, routing, and interaction with an API.
 
 
