@@ -126,7 +126,7 @@ Always use === instead of == – but obj == null is allowed to check null || und
 
 Angular (commonly referred to as "Angular 2+" or "Angular v2 and above") is a TypeScript-based open-source front-end web application platform led by the Angular Team at Google and by a community of individuals and corporations. Angular is a complete rewrite from the same team that built AngularJS.
 
-_** Coding standards used for Angular**_:
+_**Coding standards used for Angular:**_
 
 Proper naming conventions should be used for file structure.
 Single responsibility feature should be used, which makes the application cleaner, easy to read and maintain.
