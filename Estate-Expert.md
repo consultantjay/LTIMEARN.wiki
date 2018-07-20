@@ -188,7 +188,9 @@ The Service APIs are called whenever an event is hit on the User Interface. Expr
 
 `app.use(express.static(__dirname)); //to tell server that this is root folder`
 
-//2. **Service call for list users**
+
+
+**//2. Service call for list user**
 
    `app.get('/',function(req,res){`
 
