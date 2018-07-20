@@ -157,7 +157,7 @@ Fields : 23
 Node.js Query example. Documents are returned on the basis of County and/or City provided. Hotel Name and description is returned by the following query.
 
 
-//*1.**Search by County and City**`
+//*1. **Search by County and City**`
 
 `var mongojs=require('mongojs');`
 
