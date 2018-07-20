@@ -1304,9 +1304,9 @@ There is also the --invert-grep=<pattern> option. When this option is used, git 
 17.6. Filtering the log output based on author or committer
 You can use the --author=<pattern> or --committer=<pattern> to filter the log output by author or committer. You do not need to use the full name, if a substring matches, the commit is included in the log output.
 
-The following command lists all commits with an author name containing the word "Vogel".
+The following command lists all commits with an author name containing the word "test".
 
-git log --author="Vogel"
+git log --author="test"
 See also git shortlog for release announcements.
 
 18. Viewing changes with git diff and git show
@@ -1372,15 +1372,15 @@ git shortlog
 git shortlog -sn
 This command also allows you to see the commits done by a certain author or committer.
 
-# see the commits by the author "Lars Vogel"
-git shortlog --author="Lars Vogel"
+# see the commits by the author "TEst"
+git shortlog --author="Test"
 
-# see the commits by the author "Lars Vogel"
+# see the commits by the author "Test"
 # restricted by the last years
-git shortlog --author="Lars Vogel" --since=2years
+git shortlog --author="Test" --since=2years
 
-# see the number of commits by the author "Lars Vogel"
-git shortlog -s --author="Lars Vogel" --since=2years
+# see the number of commits by the author "Test"
+git shortlog -s --author="Test" --since=2years
 22. Stashing changes in Git
 22.1. The git stash command
 Git provides the git stash command which allows you to record the current state of the working directory and the staging area and to revert to the last committed revision.
