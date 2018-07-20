@@ -679,7 +679,7 @@ git log
 You see an output similar to the following.
 
 commit 30605803fcbd507df36a3108945e02908c823828
-Author: Lars Vogel <Lars.Vogel@vogella.com>
+Author: test <test@test.com>
 Date:   Mon Dec 1 10:43:42 2014 +0100
 
     Initial commit
@@ -798,18 +798,18 @@ mkdir ~/online
 cd ~/online
 
 # clone online repository
-git clone git://github.com/vogella/gitbook.git
+git clone git://github.com/test/gitbook.git
 If you have SSH access to a Git repository, you can also use the ssh protocol. The name preceding @ is the user name used for the SSH connection.
 
 # clone online repository
-git clone ssh://git@github.com/vogella/gitbook.git
+git clone ssh://git@github.com/test/gitbook.git
 
 # older syntax
-git clone git@github.com:vogella/gitbook.git
+git clone git@github.com:test/gitbook.git
 Alternatively you could clone the same repository via the http protocol.
 
 # the following will clone via HTTP
-git clone http://github.com/vogella/gitbook.git
+git clone http://github.com/test/gitbook.git
 11.5. Adding remote repositories
 If you clone a repository, Git implicitly creates a remote named origin by default. The origin remote links back to the cloned repository.
 
@@ -818,7 +818,7 @@ You can push changes to this repository via git push as Git uses origin as defau
 You can add more remotes via the git remote add [name] [URL_to_Git_repo] command. For example, if you cloned the repository from above via the Git protocol, you could add a new remote with the name github_http for the http protocol via the following command.
 
 # add the HTTPS protocol
-git remote add github_http https://vogella@github.com/vogella/gitbook.git
+git remote add github_http https://test@github.com/test/gitbook.git
 11.6. Rename remote repositories
 To rename an existing remote repository use the git remote rename command. This is demonstrated by the following listing.
 
@@ -1727,7 +1727,7 @@ git log
 The following listing shows an example output of a Git log command.
 
 commit 046474a52e0ba1f1435ad285eae0d8ef19d529bf
-Author: Lars Vogel <Lars.Vogel@gmail.com>
+Author: test <test@gmail.com>
 Date:   Wed Jun 5 12:13:04 2013 +0200
 
     Bug 409373 - Updates version number of e4 tools
@@ -1735,7 +1735,7 @@ Date:   Wed Jun 5 12:13:04 2013 +0200
     Repairs the build
 
 commit 2645d7eef0e24195fc407137200fe7e1795ecf49
-Author: Lars Vogel <Lars.Vogel@gmail.com>
+Author: test <test@gmail.com>
 Date:   Wed Jun 5 12:00:53 2013 +0200
 
     Bug 409373 - Updates version number of e4 CSS spy features
@@ -2417,8 +2417,8 @@ git filter-branch --prune-empty --subdirectory-filter FOLDER-NAME  BRANCH-NAME
 The following command replaces the email address of one author from all commits.
 
 git filter-branch -f \
---env-filter 'if [ "$GIT_AUTHOR_NAME" = "Lars Vogel" ]; then \
-GIT_AUTHOR_EMAIL="lars.vogel@gmail.com"; fi' HEAD)
+--env-filter 'if [ "$GIT_AUTHOR_NAME" = "Test" ]; then \
+GIT_AUTHOR_EMAIL="test@gmail.com"; fi' HEAD)
 49. Working with patch files
 49.1. What is a patch file?
 A patch is a text file that contains changes to other text files in a standarized format. A patch created with the git format-patch command includes meta-information about the commit (committer, date, commit message, etc) and also contains the changes introduced in binary data in the commit.
