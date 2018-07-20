@@ -1,4 +1,4 @@
-# BookMyDoctor
+## BookMyDoctor
 
 BookMyDoctor will help the Pune City by providing facility to book their appointment with the doctor conveniently. People can search Doctors on the basis of Specializations, Qualifications and Area to fix their Appointment.
 
@@ -57,8 +57,6 @@ Fields : 11
 Node.js Query example. Documents are returned on the basis of Doctor's Name provided. All rest details will be returned by the following query.
 
 ```JavaScript
-  1.Search by name.
-
       var mongojs = require('mongojs');
       var db = mongojs('final',['doctor']);
       db.doctor.find( {name:"DR GUPTA AJAY"},
@@ -100,8 +98,8 @@ app.use(express.static(__dirname));
     db.doctor.find({"qualification":req.params.qualification},function(err,docs){res.json(docs);})
     });
 
-app.listen(3001);
-console.log("server Running on port 3001");
+app.listen(3000);
+console.log("server Running on port 3000");
 
 ```
 # Help
