@@ -148,6 +148,7 @@ Node.js Query example. Documents are returned on the basis of County and/or City
 
 
 //*1.**Search by County and City**`
+
 `var mongojs=require('mongojs');`
 
 `var db=mongojs('Project',['property']);`
