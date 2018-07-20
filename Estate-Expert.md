@@ -7,23 +7,15 @@ Estate Expert is a real-estate listing and searching web application developed u
 
 
 ### **Features to be delivered**
-Search all properties
-
-Search specific properties using multiple filters such as County and City
-
-View the list of properties
-
+Search all properties.
+Search specific properties using multiple filters such as County and City.
+View the list of properties.
 Sort list of properties based on Price and Year Built.
-
 View the full details of each property listed.
-
-Map view of each property to help users compare multiple properties on the basis of location
-
-Map view of multiple properties
-
-Know more about Estate Expert
-
-Contact for any query
+Map view of each property to help users compare multiple properties on the basis of location.
+Map view of multiple properties.
+Know more about Estate Expert.
+Contact for any query.
 
 
 
@@ -31,12 +23,9 @@ Contact for any query
 
 **Future Scope**
 
-Comparing multiple properties
-
-Providing contact details of the owner/agent of a particular property
-
-Booking of residential properties
-
+Comparing multiple properties.
+Providing contact details of the owner/agent of a particular property.
+Booking of residential properties.
 Expansion of data set to further include more services and across several countries.
 
 
