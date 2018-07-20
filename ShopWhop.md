@@ -1,5 +1,5 @@
 # ShopWhop
-1. [What is ShopWhop](https://github.com/consultantjay/LTIMEARN/wiki/_new#L10)
+1. [What is ShopWhop](https://github.com/consultantjay/LTIMEARN/wiki/ShopWhop#L10)
 2. [About Us](https://github.com/consultantjay/LTIMEARN/wiki/_new#L1)
 3. [Features Delivered](https://github.com/consultantjay/LTIMEARN/wiki/_new#L2)
 4. [Future Scope](https://github.com/consultantjay/LTIMEARN/wiki/_new#L1)
