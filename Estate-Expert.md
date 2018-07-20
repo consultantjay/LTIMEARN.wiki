@@ -128,6 +128,7 @@ Coding conventions Classes: Upper camel case when naming classes. Constants: Dec
 **### React**
 In computing, React (also known as React.js or ReactJS) is a JavaScript library for building user interfaces. It is maintained by Facebook and a community of individual developers and companies.React can be used as a base in the development of single-page or mobile applications. Complex React applications usually require the use of additional libraries for state management, routing, and interaction with an API.
 
+
 ### Coding standards used for React:
 Destructuring props: It makes assigning object properties to variables feel like much less of a chore.
 One tag, one line
@@ -142,31 +143,38 @@ Fields : 23
 Node.js Query example. Documents are returned on the basis of County and/or City provided. Hotel Name and description is returned by the following query.
 
 
-`//*1.Search by County and City`
+//*1.Search by County and City`
 `var mongojs=require('mongojs');`
 
 `var db=mongojs('Project',['property']);`
 
-  `db.property.find({County:"NH-Grafton",City:"Canaan"},`
+`db.property.find({County:"NH-Grafton",City:"Canaan"},`
 
-		  `{_id:0},`
+		  `{_id:0}`
 
 		  `function(err,res){`
 
 			 `console.log(res);`
-`});`
+``});`
 
 The Service APIs are called whenever an event is hit on the User Interface. Express APIs are written in node.js with callback functions to avoid any blocking, and allows other code to be run in the meantime.
 
 `var express = require('express');`
+
 `var app=express();`
+
 `var bodyParser = require('body-parser');`
+
 `app.use(bodyParser.json());`
+
 `var mongojs=require('mongojs');`
+
 `var db = mongojs('Project',['property']);`
+
 `app.use(express.static(__dirname)); //to tell server that this is root folder`
 
 `//2. Service call for list users`
+
    `app.get('/',function(req,res){`
 
 	  `db.property.find(function(err,docs){res.json(docs);`
