@@ -42,9 +42,11 @@ React
 
 
 ### **MongoDB**
+
 MongoDB is a document database with the scalability and flexibility that you want with the querying and indexing that you need. MongoDB is a free and open-source cross-platform document-oriented database program. Classified as a NoSQL database program, MongoDB uses JSON-like documents with schemas. MongoDB is developed by MongoDB Inc., and is published under a combination of the GNU Affero General Public License and the Apache License.
 
-** Why No SQL?**
+_**Why No SQL?**_
+
 When compared to relational databases, NoSQL databases are more scalable and provide superior performance, and their data model addresses several issues that the relational model is not designed to address:
 
 Large volumes of rapidly changing structured, semi-structured, and unstructured data.
@@ -60,9 +62,11 @@ Maintaining backwards compatibility.
 
 
 ### **Node.js**
+
 Node.js is an open-source, cross-platform JavaScript run-time environment that executes JavaScript code server-side. Historically, JavaScript was used primarily for client-side scripting, in which scripts written in JavaScript are embedded in a webpage's HTML and run client-side by a JavaScript engine in the user's web browser.
 
-**Coding standards used for Node.js**:
+_**Coding standards used for Node.js**:_
+
 Keep lines shorter than 80 characters.
 
 Tab spaces must be 2 spaces.
@@ -106,9 +110,11 @@ null, undefined: Don't set things to undefined. Reserve that value to mean "not 
 
 
 ### **Express.js**
+
 Express.js, or simply Express, is a web application framework for Node.js, released as free and open-source software under the MIT License. It is designed for building web applications and APIs.It has been called the de facto standard server framework for Node.js.
 
-**Coding standards used for Express.js:**
+_**Coding standards used for Express.js:**_
+
 2 spaces – for indentation
 Single quotes for strings
 No semicolons
@@ -117,9 +123,11 @@ Always use === instead of == – but obj == null is allowed to check null || und
 
 
 ### **Angular**
+
 Angular (commonly referred to as "Angular 2+" or "Angular v2 and above") is a TypeScript-based open-source front-end web application platform led by the Angular Team at Google and by a community of individuals and corporations. Angular is a complete rewrite from the same team that built AngularJS.
 
-** Coding standards used for Angular**:
+_** Coding standards used for Angular**_:
+
 Proper naming conventions should be used for file structure.
 Single responsibility feature should be used, which makes the application cleaner, easy to read and maintain.
 Proper naming naming conventions across the project is vital for maintaining consistency.
@@ -130,10 +138,12 @@ Coding conventions Classes: Upper camel case when naming classes. Constants: Dec
 
 
 ### **React**
+
 In computing, React (also known as React.js or ReactJS) is a JavaScript library for building user interfaces. It is maintained by Facebook and a community of individual developers and companies.React can be used as a base in the development of single-page or mobile applications. Complex React applications usually require the use of additional libraries for state management, routing, and interaction with an API.
 
 
-_Coding standards used for React:_
+_**Coding standards used for React:**_
+
 Destructuring props: It makes assigning object properties to variables feel like much less of a chore.
 One tag, one line
 Wrap up: Only write JSX on the right side of an = or a return.
