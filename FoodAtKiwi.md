@@ -23,10 +23,14 @@ FoodAtKiwi will provide all necessary information required by the customer. It w
 ##  About
 FoodAtKiwi is built on all the latest technologies that include:
 
-##  MongoDB
+MongoDB
+
 Node.js
+
 Express.js
+
 Angular
+
 ##  MongoDB
 MongoDB is a document database with the scalability and flexibility that you want with the querying and indexing that you need. MongoDB is a free and open-source cross-platform document-oriented database program. Classified as a NoSQL database program, MongoDB uses JSON-like documents with schemas. MongoDB is developed by MongoDB Inc., and is published under a combination of the GNU Affero General Public License and the Apache License.
 
@@ -53,35 +57,47 @@ Fields : 11
 
 Node.js Query example. Documents are returned on the basis of zonal area, city and restaurant name provided. This query search restaurant on the basis of zonal area and restaurant name.
 
-//*1.Search by zonal_area and restaurant name
+**//*1.Search by zonal_area and restaurant name**
 
-var mongojs=require('mongojs');
-var db=mongojs('Proj',['deb']);
-    db.trip.aggregate([{$match:{$and:[{zonal_area:"SOUTHEAST-US",name:"McDonald's"}]}},
-         {area:1,hotel_star_rating:1,area:1,property_name:1,_id:0,city:1}}], function(err,res) { 
-                      console.log(res); }); 
+`var mongojs=require('mongojs');`
+`var db=mongojs('Proj',['deb']);`
+    `db.trip.aggregate([{$match:{$and:[{zonal_area:"SOUTHEAST-US",name:"McDonald's"}]}},`
+         `{area:1,hotel_star_rating:1,area:1,property_name:1,_id:0,city:1}}], function(err,res) { `
+                      `console.log(res); });` 
 
 The Service APIs are called whenever an event is hit on the User Interface. Express APIs are written in node.js with callback functions to avoid any blocking, and allows other code to be run in the meantime.
 
-var express = require('express');
+`var express = require('express');`
 
-var app=express();
-var bodyParser = require('body-parser'); 
-app.use(bodyParser.json()); 
-var mongojs=require('mongojs');
-var db = mongojs('Pro',['trip']); 
-app.use(express.static(__dirname)); //to tell server that this is root folder
+`var app=express();`
 
- //Service call for all restaurants according to city and restaurant name
+`var bodyParser = require('body-parser'); `
 
-  app.get(''/city/:city/name/:name',function(req,res) { 
-            db.trip.aggregate([{$match:{$and:[{city:req.params.city}, 
-              {name:req.params.name}]}}, 
-                    {$project:{area:1,hotel_star_rating:1,area:1,property_name:1,_id:0,city:1}}],function(err,docs){ 
-                     res.json(docs); });
-                      });
-                     app.listen(3000);
-   console.log("Running on port 3000");
+`app.use(bodyParser.json()); `
+
+`var mongojs=require('mongojs');`
+
+`var db = mongojs('Pro',['trip']); `
+
+`app.use(express.static(__dirname)); //to tell server that this is root folder`
+
+ **//Service call for all restaurants according to city and restaurant name**
+
+`  app.get(''/city/:city/name/:name',function(req,res) { `
+
+            `db.trip.aggregate([{$match:{$and:[{city:req.params.city}, `
+
+              `{name:req.params.name}]}}, `
+
+                    `{$project:{area:1,hotel_star_rating:1,area:1,property_name:1,_id:0,city:1}}],function(err,docs){ `
+
+                     `res.json(docs); });`
+
+                      `});`
+                     `app.listen(3000);`
+
+   `console.log("Running on port 3000");`
+
 
 
    
