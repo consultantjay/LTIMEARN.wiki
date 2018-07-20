@@ -60,10 +60,15 @@ Node.js Query example. Documents are returned on the basis of zonal area, city a
 **//*1.Search by zonal_area and restaurant name**
 
 `var mongojs=require('mongojs');`
+
 `var db=mongojs('Proj',['deb']);`
+
     `db.trip.aggregate([{$match:{$and:[{zonal_area:"SOUTHEAST-US",name:"McDonald's"}]}},`
+
          `{area:1,hotel_star_rating:1,area:1,property_name:1,_id:0,city:1}}], function(err,res) { `
+
                       `console.log(res); });` 
+
 
 The Service APIs are called whenever an event is hit on the User Interface. Express APIs are written in node.js with callback functions to avoid any blocking, and allows other code to be run in the meantime.
 
@@ -95,8 +100,7 @@ The Service APIs are called whenever an event is hit on the User Interface. Expr
 
                       `});`
                      `app.listen(3000);`
-
-   `console.log("Running on port 3000");`
+ `console.log("Running on port 3000");`
 
 
 
