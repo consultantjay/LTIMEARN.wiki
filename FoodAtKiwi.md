@@ -53,31 +53,30 @@ Fields : 11
 
 Node.js Query example. Documents are returned on the basis of zonal area, city and restaurant name provided. This query search restaurant on the basis of zonal area and restaurant name.
 
-var mongojs=require('mongojs');
-var db = mongojs('Proj',['deb'])
-db.deb.find({zonal_area:"SOUTHEAST-US",name:"McDonald's"},
-            {address:1,city:1,zonal_area:1,name:1,Rating:1,_id:0,postalCode:1,websites:1},
-            function(err,res){
-            console.log(res);});
+   var mongojs=require('mongojs');
+   var db = mongojs('Proj',['deb'])
+     db.deb.find({zonal_area:"SOUTHEAST-US",name:"McDonald's"},
+                 {address:1,city:1,zonal_area:1,name:1,Rating:1,_id:0,postalCode:1,websites:1},
+                 function(err,res){
+                 console.log(res);});
 
 The Service APIs are called whenever an event is hit on the User Interface. Express APIs are written in node.js with callback functions to avoid any blocking, and allows other code to be run in the meantime.
 
-var express = require('express');
+  var express = require('express');
+  var app=express();
+  var bodyParser = require('body-parser'); 
+  app.use(bodyParser.json()); 
+  var mongojs=require('mongojs');
+  var db = mongojs('Proj',['deb']); 
+  app.use(express.static(__dirname)); //to tell server that this is root folder
 
-var app=express();
-var bodyParser = require('body-parser'); 
-app.use(bodyParser.json()); 
-var mongojs=require('mongojs');
-var db = mongojs('Proj',['deb']); 
-app.use(express.static(__dirname)); //to tell server that this is root folder
-
- //Service call for all restaurants according to city and restaurant name
+   //Service call for all restaurants according to city and restaurant name
 
   app.get('/city/:city/name/:name',function(req,res){
   db.deb.find({city:req.params.city,name:req.params.name},
-            {address:1,city:1,zonal_area:1,name:1,Rating:1,_id:0,postalCode:1,websites:1},function(err,docs){
+               {address:1,city:1,zonal_area:1,name:1,Rating:1,_id:0,postalCode:1,websites:1},function(err,docs){
                 res.send(docs);
-              });
+               });
              });
-   app.listen(3000);
-   console.log("Running on port 3000");
+             app.listen(3000);
+             console.log("Running on port 3000");
