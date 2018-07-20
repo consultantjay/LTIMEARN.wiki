@@ -18,7 +18,7 @@ FoodAtKiwi will provide all necessary information required by the customer. It w
 
 2.Order Food Online
 
-3.To add Login module# # 
+3.To add Login module
 
 ##  About
 FoodAtKiwi is built on all the latest technologies that include:
