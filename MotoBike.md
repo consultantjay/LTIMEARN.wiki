@@ -1,7 +1,7 @@
 # What is Motobike.com?
 
 
-Motobike,is a web application developed to explore various motorbikes in automobile industries. Motobike provides with Information of multiple motorbikes. As the industry of automobile is continously growing, they comes up with new features, and the users our not aware of that. Motobike is one plateform where you can get the full knowledge of bike and can compare the bikes and there features. Motobike is a perfect solution for that.
+Motobike,is a web application developed to explore various motorbikes in automobile industries. Motobike provides with Information of multiple motorbikes. As the industry of automobile is continously growing, they comes up with new features, which users are not aware of. Motobike is one plateform where you can get the full knowledge of bike and can compare the bikes and there features. Motobike is a perfect solution for that.
 
 ## Product Description:
 
