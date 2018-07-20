@@ -41,9 +41,9 @@ Angular (commonly referred to as "Angular 2+" or "Angular v2 and above") is a Ty
 
 # References
 
-[MongoDb](https://docs.mongodb.com/manual/tutorial/)
-[Express.Js](https://expressjs.com/en/guide/routing.html)
-[Angular](https://angular.io/docs)
-[Node.js](https://nodejs.org/en/docs/)
+* [MongoDb](https://docs.mongodb.com/manual/tutorial/)
+* [Express.Js](https://expressjs.com/en/guide/routing.html)
+* [Angular](https://angular.io/docs)
+* [Node.js](https://nodejs.org/en/docs/)
 
 
