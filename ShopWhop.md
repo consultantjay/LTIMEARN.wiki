@@ -1,9 +1,9 @@
 # ShopWhop
-1. [What is ShopWhop](https://github.com/consultantjay/LTIMEARN/ShopWhop)
-2. [Features Delivered](https://github.com/consultantjay/LTIMEARN/wiki/_new#L2)
-3. [Future Scope](https://github.com/consultantjay/LTIMEARN/wiki/_new#L1)
-4. [Technology used](https://github.com/consultantjay/LTIMEARN/wiki/_new#L1)
-5. [Development Approach](https://github.com/consultantjay/LTIMEARN/wiki/_new#L1)
+1. What is ShopWhop
+2. Features Delivered
+3. Future Scope
+4. Technology used
+5. Development Approach
 
 ## What is ShopWhop?
 
