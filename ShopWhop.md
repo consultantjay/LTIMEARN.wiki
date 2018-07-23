@@ -49,7 +49,7 @@ Clothes, electronics, accessories - whatever your need for the hour maybe, ShopW
 
 1. MongoDb
 2. ExpressJs
-3. AngularJs
+3. Angular
 4. NodeJs
 
 ### MongoDb
@@ -63,7 +63,7 @@ Express provides a thin layer of fundamental web application features, without o
 
 `$ npm install express --save`
 
-### AngularJs
+### Angular
 
 Angular is a TypeScript-based open-source front-end web application platform led by the Angular Team at Google and by a community of individuals and corporations. Angular is a complete rewrite from the same team that built AngularJS
 
